@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.lock
+.env
+Facturas/*.pdf
+Facturas_extra_no_incluir/
